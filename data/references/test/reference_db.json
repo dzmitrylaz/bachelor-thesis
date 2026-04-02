@@ -1,0 +1,1214 @@
+{
+  "references": [
+    {
+      "id": "ref_001",
+      "image": "ref_001.jpg",
+      "descriptor_file": "ref_001.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 5.0,
+      "direction": [
+        0.9961946980917455,
+        0.0,
+        0.08715574274765817
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_002",
+      "image": "ref_002.jpg",
+      "descriptor_file": "ref_002.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_003",
+      "image": "ref_003.jpg",
+      "descriptor_file": "ref_003.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 37.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.7986355100472928,
+        0.6018150231520483,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_004",
+      "image": "ref_004.jpg",
+      "descriptor_file": "ref_004.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 75.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.25881904510252074,
+        0.9659258262890683,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_005",
+      "image": "ref_005.jpg",
+      "descriptor_file": "ref_005.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 90.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_006",
+      "image": "ref_006.jpg",
+      "descriptor_file": "ref_006.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 220.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.766044443118978,
+        -0.6427876096865393,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_007",
+      "image": "ref_007.jpg",
+      "descriptor_file": "ref_007.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 1392,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 270.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -1.8369701987210297e-16,
+        -1.0,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_008",
+      "image": "ref_008.jpg",
+      "descriptor_file": "ref_008.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 310.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.6427876096865393,
+        -0.7660444431189781,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_009",
+      "image": "ref_009.jpg",
+      "descriptor_file": "ref_009.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 340.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.9396926207859084,
+        -0.3420201433256686,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_010",
+      "image": "ref_010.jpg",
+      "descriptor_file": "ref_010.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 10.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.984807753012208,
+        0.17364817766693033,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_011",
+      "image": "ref_011.jpg",
+      "descriptor_file": "ref_011.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.65,
+        1.85,
+        1.65
+      ],
+      "yaw_deg": 60.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_012",
+      "image": "ref_012.jpg",
+      "descriptor_file": "ref_012.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 345.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.9659258262890683,
+        -0.2588190451025207,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_013",
+      "image": "ref_013.jpg",
+      "descriptor_file": "ref_013.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 20.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.9396926207859084,
+        0.3420201433256687,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_014",
+      "image": "ref_014.jpg",
+      "descriptor_file": "ref_014.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 50.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.6427876096865394,
+        0.766044443118978,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_015",
+      "image": "ref_015.jpg",
+      "descriptor_file": "ref_015.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 1869,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 90.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        6.123233995736766e-17,
+        1.0,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_016",
+      "image": "ref_016.jpg",
+      "descriptor_file": "ref_016.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 60.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_017",
+      "image": "ref_017.jpg",
+      "descriptor_file": "ref_017.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 10.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.984807753012208,
+        0.17364817766693033,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_018",
+      "image": "ref_018.jpg",
+      "descriptor_file": "ref_018.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 120.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.49999999999999983,
+        0.8660254037844387,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_019",
+      "image": "ref_019.jpg",
+      "descriptor_file": "ref_019.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 1802,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 230.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.6427876096865395,
+        -0.7660444431189779,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_020",
+      "image": "ref_020.jpg",
+      "descriptor_file": "ref_020.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 255.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.25881904510252063,
+        -0.9659258262890683,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_021",
+      "image": "ref_021.jpg",
+      "descriptor_file": "ref_021.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 265.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.08715574274765825,
+        -0.9961946980917455,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_022",
+      "image": "ref_022.jpg",
+      "descriptor_file": "ref_022.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 275.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.08715574274765789,
+        -0.9961946980917455,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_023",
+      "image": "ref_023.jpg",
+      "descriptor_file": "ref_023.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 290.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.342020143325669,
+        -0.9396926207859083,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_024",
+      "image": "ref_024.jpg",
+      "descriptor_file": "ref_024.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 310.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.6427876096865393,
+        -0.7660444431189781,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_025",
+      "image": "ref_025.jpg",
+      "descriptor_file": "ref_025.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        2.37,
+        1.37,
+        1.53
+      ],
+      "yaw_deg": 350.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.984807753012208,
+        -0.1736481776669304,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_026",
+      "image": "ref_026.jpg",
+      "descriptor_file": "ref_026.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.5,
+        0.57,
+        1.95
+      ],
+      "yaw_deg": 350.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.984807753012208,
+        -0.1736481776669304,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_027",
+      "image": "ref_027.jpg",
+      "descriptor_file": "ref_027.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.5,
+        0.57,
+        1.95
+      ],
+      "yaw_deg": 25.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.9063077870366499,
+        0.42261826174069944,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_028",
+      "image": "ref_028.jpg",
+      "descriptor_file": "ref_028.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.5,
+        0.57,
+        1.95
+      ],
+      "yaw_deg": 55.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.573576436351046,
+        0.8191520442889918,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_029",
+      "image": "ref_029.jpg",
+      "descriptor_file": "ref_029.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.5,
+        0.57,
+        1.95
+      ],
+      "yaw_deg": 45.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.7071067811865476,
+        0.7071067811865475,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_030",
+      "image": "ref_030.jpg",
+      "descriptor_file": "ref_030.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.5,
+        0.57,
+        1.95
+      ],
+      "yaw_deg": 75.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.25881904510252074,
+        0.9659258262890683,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_031",
+      "image": "ref_031.jpg",
+      "descriptor_file": "ref_031.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.5,
+        0.57,
+        1.95
+      ],
+      "yaw_deg": 85.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.08715574274765814,
+        0.9961946980917455,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_032",
+      "image": "ref_032.jpg",
+      "descriptor_file": "ref_032.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.5,
+        0.57,
+        1.95
+      ],
+      "yaw_deg": 325.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.8191520442889916,
+        -0.5735764363510465,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_033",
+      "image": "ref_033.jpg",
+      "descriptor_file": "ref_033.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.5,
+        0.57,
+        1.95
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_034",
+      "image": "ref_034.jpg",
+      "descriptor_file": "ref_034.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        0.5,
+        0.57,
+        1.95
+      ],
+      "yaw_deg": 20.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.9396926207859084,
+        0.3420201433256687,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_035",
+      "image": "ref_035.jpg",
+      "descriptor_file": "ref_035.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.65,
+        1.95,
+        1.55
+      ],
+      "yaw_deg": 255.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.25881904510252063,
+        -0.9659258262890683,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_036",
+      "image": "ref_036.jpg",
+      "descriptor_file": "ref_036.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.65,
+        1.95,
+        1.55
+      ],
+      "yaw_deg": 265.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.08715574274765825,
+        -0.9961946980917455,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_037",
+      "image": "ref_037.jpg",
+      "descriptor_file": "ref_037.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.65,
+        1.95,
+        1.55
+      ],
+      "yaw_deg": 235.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.5735764363510464,
+        -0.8191520442889916,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_038",
+      "image": "ref_038.jpg",
+      "descriptor_file": "ref_038.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.65,
+        1.95,
+        1.55
+      ],
+      "yaw_deg": 240.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.5000000000000004,
+        -0.8660254037844384,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_039",
+      "image": "ref_039.jpg",
+      "descriptor_file": "ref_039.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.65,
+        1.95,
+        1.55
+      ],
+      "yaw_deg": 240.0,
+      "pitch_deg": 10.0,
+      "direction": [
+        -0.49240387650610445,
+        -0.8528685319524429,
+        0.17364817766693033
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_040",
+      "image": "ref_040.jpg",
+      "descriptor_file": "ref_040.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.65,
+        1.95,
+        1.55
+      ],
+      "yaw_deg": 155.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.9063077870366499,
+        0.4226182617406995,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_041",
+      "image": "ref_041.jpg",
+      "descriptor_file": "ref_041.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.65,
+        1.95,
+        1.55
+      ],
+      "yaw_deg": 157.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.9205048534524404,
+        0.39073112848927377,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_042",
+      "image": "ref_042.jpg",
+      "descriptor_file": "ref_042.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.65,
+        1.95,
+        1.55
+      ],
+      "yaw_deg": 157.0,
+      "pitch_deg": 5.0,
+      "direction": [
+        -0.9170020545770403,
+        0.3892442785804191,
+        0.08715574274765817
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_043",
+      "image": "ref_043.jpg",
+      "descriptor_file": "ref_043.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.65,
+        1.95,
+        1.55
+      ],
+      "yaw_deg": 255.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.25881904510252063,
+        -0.9659258262890683,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_044",
+      "image": "ref_044.jpg",
+      "descriptor_file": "ref_044.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 190.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.984807753012208,
+        -0.17364817766693047,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_045",
+      "image": "ref_045.jpg",
+      "descriptor_file": "ref_045.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 245.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.42261826174069916,
+        -0.90630778703665,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_046",
+      "image": "ref_046.jpg",
+      "descriptor_file": "ref_046.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 268.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.03489949670250076,
+        -0.9993908270190958,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_047",
+      "image": "ref_047.jpg",
+      "descriptor_file": "ref_047.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 295.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.4226182617406996,
+        -0.9063077870366498,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_048",
+      "image": "ref_048.jpg",
+      "descriptor_file": "ref_048.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 320.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.7660444431189778,
+        -0.6427876096865396,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_049",
+      "image": "ref_049.jpg",
+      "descriptor_file": "ref_049.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 25.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.9063077870366499,
+        0.42261826174069944,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_050",
+      "image": "ref_050.jpg",
+      "descriptor_file": "ref_050.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 35.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        0.8191520442889918,
+        0.573576436351046,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_051",
+      "image": "ref_051.jpg",
+      "descriptor_file": "ref_051.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 100.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.1736481776669303,
+        0.984807753012208,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_052",
+      "image": "ref_052.jpg",
+      "descriptor_file": "ref_052.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 115.0,
+      "pitch_deg": -5.0,
+      "direction": [
+        -0.4210100716628343,
+        0.9028590122851736,
+        -0.08715574274765817
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_053",
+      "image": "ref_053.jpg",
+      "descriptor_file": "ref_053.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 125.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.5735764363510462,
+        0.8191520442889917,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_054",
+      "image": "ref_054.jpg",
+      "descriptor_file": "ref_054.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 120.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.49999999999999983,
+        0.8660254037844387,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    },
+    {
+      "id": "ref_055",
+      "image": "ref_055.jpg",
+      "descriptor_file": "ref_055.npz",
+      "width": 4032,
+      "height": 3024,
+      "num_keypoints": 2000,
+      "position": [
+        3.05,
+        0.79,
+        0.84
+      ],
+      "yaw_deg": 195.0,
+      "pitch_deg": 0.0,
+      "direction": [
+        -0.9659258262890683,
+        -0.2588190451025208,
+        0.0
+      ],
+      "zone": null,
+      "notes": null
+    }
+  ]
+}
