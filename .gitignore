@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Runtime / generated
+data/runtime/
+data/references/descriptors/
+data/calibration/camera_calibration.npz
+
+# Large raw assets if needed
+# Uncomment if you do NOT want them in git:
+# data/polycam/raw_export/
+# data/polycam/room_mesh_or_pointcloud/
