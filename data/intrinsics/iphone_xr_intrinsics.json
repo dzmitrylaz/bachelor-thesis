@@ -1,0 +1,11 @@
+{
+  "device": "iPhone XR",
+  "camera": "rear_main",
+  "width": 1920,
+  "height": 1080,
+  "K": [
+    [fx, 0, cx],
+    [0, fy, cy],
+    [0, 0, 1]
+  ]
+}
